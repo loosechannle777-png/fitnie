@@ -1,0 +1,23 @@
+name = "fitnie-api"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+# Cloudflare D1 database. database_id is filled in by deploy.ps1 after "wrangler d1 create fitnie".
+[[d1_databases]]
+binding = "DB"
+database_name = "fitnie"
+database_id = "ce3f1625-a82e-4b73-b66d-7495c366d93b"
+migrations_dir = "migrations"
+
+[vars]
+APP_URL = "https://loosechannle777-png.github.io/fitnie/"
+# web app, Android app (https://localhost), iPhone app shell (capacitor://localhost), local testing
+ALLOWED_ORIGINS = "https://loosechannle777-png.github.io,https://localhost,capacitor://localhost,http://localhost,http://127.0.0.1:*,http://localhost:*"
+AI_MODEL = "claude-opus-5-6"
+# photo / label / text analyses per person per day, and for everyone together per day (protects the API credit)
+AI_PER_USER = "25"
+AI_TOTAL = "300"
+# usernames (comma separated) that get AI_VIP_LIMIT per day instead
+AI_VIP = ""
+AI_VIP_LIMIT = "100"

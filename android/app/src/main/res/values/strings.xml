@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Fitnie</string>
+    <string name="title_activity_main">Fitnie</string>
+    <string name="package_name">app.fitnie.mobile</string>
+    <string name="custom_url_scheme">app.fitnie.mobile</string>
+    <!-- notification shown while a run is being recorded (background-geolocation plugin) -->
+    <string name="capacitor_background_geolocation_notification_channel_name">บันทึกการวิ่ง</string>
+    <string name="capacitor_background_geolocation_notification_icon">drawable/ic_stat_fitnie</string>
+    <string name="capacitor_background_geolocation_notification_color">#c6ff3d</string>
+</resources>

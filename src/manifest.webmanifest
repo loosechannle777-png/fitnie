@@ -1,0 +1,23 @@
+{
+  "id": "./",
+  "name": "Fitnie ฟิตนี่ · วิ่ง + นับแคล",
+  "short_name": "Fitnie",
+  "description": "จดอาหาร ถ่ายรูปให้ AI นับแคลอรี่ สแกนบาร์โค้ด จับเวลาวิ่งด้วย GPS เปลี่ยนธีมได้ 12 แบบ",
+  "lang": "th",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0f14",
+  "theme_color": "#0b0f14",
+  "categories": ["health", "fitness", "lifestyle"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "เริ่มวิ่ง", "short_name": "วิ่ง", "url": "./?rec=1", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "ไดอารี่อาหาร", "short_name": "อาหาร", "url": "./#/food", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
